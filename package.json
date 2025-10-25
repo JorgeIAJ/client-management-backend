@@ -1,0 +1,20 @@
+{
+  "name": "client-management-backend",
+  "version": "1.0.0",
+  "description": "Sistema backend para gestión de cartera de clientes desarrollado con NestJS",
+  "author": "JorgeIAJ",
+  "license": "MIT",
+  "keywords": [
+    "nestjs",
+    "api",
+    "client-management",
+    "crm",
+    "sqlite",
+    "typeorm",
+    "jwt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JorgeIAJ/client-management-backend"
+  }
+}
